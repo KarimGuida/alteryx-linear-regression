@@ -110,7 +110,7 @@
       </GuiSettings>
       <Properties>
         <Configuration>
-          <TempFile>C:\Users\xboxs\AppData\Local\Temp\Alteryx\Engine_22468_8728bd178c49470ab09aff13e7b4206d_\Engine_22468_b313ce41c8064dfda7dca8254b667194~.yxdb</TempFile>
+          <TempFile>C:\Users\xboxs\AppData\Local\Temp\Alteryx\Engine_18060_512327563ce14ad3b1bd9955f175549e_\Engine_18060_9603075ac2b349f8bcdf0af3da8881d7~.yxdb</TempFile>
           <TempFileDataProfiling />
           <Layout>
             <ViewMode>Single</ViewMode>
@@ -138,7 +138,7 @@
       </GuiSettings>
       <Properties>
         <Configuration>
-          <TempFile>C:\Users\xboxs\AppData\Local\Temp\Alteryx\Engine_22468_8728bd178c49470ab09aff13e7b4206d_\Engine_22468_668c8d2d315b423da012285bf46a04e3~.yxdb</TempFile>
+          <TempFile>C:\Users\xboxs\AppData\Local\Temp\Alteryx\Engine_18060_512327563ce14ad3b1bd9955f175549e_\Engine_18060_3e205f85a54d48cbade9cbef632f3212~.yxdb</TempFile>
           <TempFileDataProfiling />
           <Layout>
             <ViewMode>Single</ViewMode>
@@ -175,9 +175,6 @@
           <DefaultAnnotationText>Train Test Split</DefaultAnnotationText>
           <Left value="False" />
         </Annotation>
-        <Dependencies>
-          <Implicit />
-        </Dependencies>
       </Properties>
       <EngineSettings Macro="Predictive Tools\Create_Samples.yxmc" />
     </Node>
@@ -196,7 +193,7 @@
           <Value name="set_seed_external_cv">True</Value>
           <Value name="lambda_1se">True</Value>
           <Value name="lambda_min">False</Value>
-          <Value name="Model Name">Linear Regression</Value>
+          <Value name="Model Name">Linear_Regression</Value>
           <Value name="Y Var">price</Value>
           <Value name="X Vars">year_sold,property_tax,insurance,beds,baths,sqft,year_built,lot_size,basement,Age,Popular_Home,Recession_Period,Bunglow,Condo</Value>
           <Value name="Omit Constant">False</Value>
@@ -216,7 +213,7 @@
         </Configuration>
         <Annotation DisplayMode="1">
           <Name>Linear Regression</Name>
-          <DefaultAnnotationText>Linear Regression</DefaultAnnotationText>
+          <DefaultAnnotationText>Linear_Regression</DefaultAnnotationText>
           <Left value="False" />
         </Annotation>
       </Properties>
@@ -228,7 +225,7 @@
       </GuiSettings>
       <Properties>
         <Configuration>
-          <TempFile>C:\Users\xboxs\AppData\Local\Temp\Alteryx\Engine_22468_8728bd178c49470ab09aff13e7b4206d_\Engine_22468_0087c74e62d7408ba4e6b31533f88e15~.yxdb</TempFile>
+          <TempFile>C:\Users\xboxs\AppData\Local\Temp\Alteryx\Engine_18060_512327563ce14ad3b1bd9955f175549e_\Engine_18060_341bfa1fff97428a8fd3456c9545a1cf~.yxdb</TempFile>
           <TempFileDataProfiling />
           <Layout>
             <ViewMode>Single</ViewMode>
@@ -324,7 +321,7 @@
       </GuiSettings>
       <Properties>
         <Configuration>
-          <TempFile>C:\Users\xboxs\AppData\Local\Temp\Alteryx\Engine_22468_8728bd178c49470ab09aff13e7b4206d_\Engine_22468_b0686f6bdc6f4fb6a8eb103419cd8581~.yxdb</TempFile>
+          <TempFile>C:\Users\xboxs\AppData\Local\Temp\Alteryx\Engine_18060_512327563ce14ad3b1bd9955f175549e_\Engine_18060_77875fe069694bf1aa69ecebd966f5af~.yxdb</TempFile>
           <TempFileDataProfiling />
           <Layout>
             <ViewMode>Single</ViewMode>
@@ -415,7 +412,7 @@
     <IsTemplate value="False" />
     <MetaInfo>
       <NameIsFileName value="True" />
-      <Name>Lab3</Name>
+      <Name>linear_regression_real_estate</Name>
       <Description />
       <RootToolName />
       <ToolVersion />
